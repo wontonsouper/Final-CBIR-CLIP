@@ -1,0 +1,7 @@
+streamlit
+numpy
+pillow
+opencv-python
+scikit-image
+piq
+git+https://github.com/openai/CLIP.git
